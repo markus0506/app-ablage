@@ -1,0 +1,4 @@
+nummer=6
+version=0.5
+android=daten.bin
+android_sha256=80f72cc3bcc15d946dd20f82d030403cc5d44bd091b061ddd8dee0603ec47c11
