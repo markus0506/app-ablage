@@ -1,4 +1,4 @@
-nummer=19
-version=1.8
+nummer=20
+version=1.9
 android=daten.bin
-android_sha256=6d63f8290e50a764ce56bd1bb207098fdffd6ffbb38b675fe6bf15ee64d93035
+android_sha256=a6c94e0ff74b24bb31bd9cf42c012c94340bcb2521e39ecce298c9fa08ebdcee
