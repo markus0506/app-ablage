@@ -1,4 +1,4 @@
-nummer=16
-version=1.5
+nummer=17
+version=1.6
 android=daten.bin
-android_sha256=9cd4239d0b525c67ead59e59f45c8ce6af2787c4df7eea990de0fbde411f8122
+android_sha256=6be6a6a186ba5f78491e0c098997fdc5613b32b97c78dad80ccffb776e6ff81a
