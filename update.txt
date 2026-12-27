@@ -1,4 +1,4 @@
-nummer=29
-version=0.28
+nummer=30
+version=0.29
 android=daten.bin
-android_sha256=84c3d50a759ecac9effaefbaee371cec3e81788e7060f0180eb844f18991ee65
+android_sha256=0d361e459bb94544cc377ac4c13b5cb991990aa6dad2d0804e1c0d22bd9684a2
