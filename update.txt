@@ -1,4 +1,4 @@
-nummer=56
-version=0.55
+nummer=57
+version=0.56
 android=daten.bin
-android_sha256=14ad97343120b5f423e7e8daa645a5c9b23c3b12cb75c97a8ef90e45677196a4
+android_sha256=5a30a2bce0b8ffcddf40d6813e2e74c2ce620a5003c6911e77e0969f057a5861
