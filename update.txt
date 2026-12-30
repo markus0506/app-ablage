@@ -1,4 +1,4 @@
-nummer=49
-version=0.48
+nummer=50
+version=0.49
 android=daten.bin
-android_sha256=b70800146abb70bbfb456eadf20d2bccb461d8f88be6ea554d93b14eb1bbbec6
+android_sha256=514a418c05d11d9e2a3cfd0fd44a8ed40ffed2b2a21c7ef4e2bbb802f8fb6196
