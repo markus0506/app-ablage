@@ -1,7 +1,7 @@
-nummer=67
-version=0.66
+nummer=68
+version=0.67
 android=daten.bin
-android_sha256=7542c892e08ea9814b86aff6ebf3d99c5e62f90eb48955e89a6eec989382f8ed
+android_sha256=60a9ca458d3b5857a6f8f3332722af7de934546415c1bb4dd87fbfe29563dbaa
 ps5=ps5.bin
 ps5_sha256=00f62fd12cd514ce783c6c090f0295c8d732b00867439a03f31a05feacc7c8fd
 ps5_nummer=67
